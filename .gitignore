@@ -1,0 +1,21 @@
+# OS / System files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# IDE settings
+.vscode/
+.idea/
