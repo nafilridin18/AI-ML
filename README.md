@@ -24,36 +24,44 @@ A structured, hands-on repository documenting my complete **AI & Machine Learnin
 
 ```text
 AI-ML/
-├── Python/                                # Stage 1: Core Python, OOP, File Handling & Practice
-│   ├── Basic/                             # Variables, types, operators, loops, data structures, functions
-│   ├── File Handle/                       # File_Handling.ipynb (text processing & error handling)
-│   ├── oop/                               # oop.ipynb (Classes, Inheritance, Polymorphism, Encapsulation, Abstraction)
-│   └── Practice/                          # Practice Day, Function problems & Beginner/Medium/Hard sets
+├── 00_Course_Resources/                         # Course syllabus, journey roadmap & student instructions
+│   ├── AI ML Outline.pdf
+│   ├── AI_ML_Journey.pdf
+│   └── Phitron AI_ML Student Instruction.pdf
 │
-├── Numpy/                                 # Stage 2: Numerical Computing with NumPy
-│   ├── Numpy_NDArray.ipynb                # Array creation, dtypes, indexing, slicing, copy vs view, matrices
-│   ├── Data-Analysis.ipynb                # Math, logical ops, sorting, searching, statistics, linear algebra
-│   └── Dataset.ipynb                      # Dataset array operations + reference screenshots
+├── 01_Python/                                   # Stage 1: Core Python, Practice, File Handling & OOP
+│   ├── 01_Basics/                               # Variables, types, operators, loops, data structures, functions
+│   ├── 02_Practice/
+│   │   ├── 01_Basics_Practice_Day/              # Python Basics Practice Day (p1.py – p9.py)
+│   │   ├── 02_Functions/                        # Function problems (problem_1.py – problem_5.py)
+│   │   └── 03_Extra_Practice/                   # 01_Beginner, 02_Medium, 03_Hard
+│   ├── 03_File_Handling/                        # File_Handling.ipynb (text processing & error handling)
+│   ├── 04_OOP/                                  # oop.ipynb (Classes, Inheritance, Polymorphism, Encapsulation, Abstraction)
+│   └── screenshots/                             # Reference screenshots
 │
-├── Pandas/                                # Stage 3: Tabular Data Analysis with Pandas
-│   ├── Pandas 1/                          # pandas.ipynb (CSV/Excel/JSON/Parquet I/O, loc/iloc, sorting, filtering)
-│   └── Pandas 2/                          # pandas_2.ipynb (Nulls, duplicates, apply, datetime, groupby + practice)
+├── 02_NumPy/                                    # Stage 2: Numerical Computing with NumPy
+│   ├── Numpy_NDArray.ipynb                      # Array creation, dtypes, indexing, slicing, copy vs view, matrices
+│   ├── Data-Analysis.ipynb                      # Math, logical ops, sorting, searching, statistics, linear algebra
+│   ├── Dataset.ipynb                            # Dataset array operations
+│   └── screenshots/                             # Reference screenshots
 │
-├── Data Visualization/                    # Stage 4: Static & Interactive Visualization
-│   ├── Part 1/                            # Matplotlib (Line, Scatter, Histogram, Bar, Pie) + solve.ipynb
-│   └── Part 2/                            # Seaborn & Plotly Express (KDE, Facet, Pairplot, Regplot, Interactive)
+├── 03_Pandas/                                   # Stage 3: Tabular Data Analysis with Pandas
+│   ├── 01_Pandas_Basics/                        # pandas.ipynb (CSV/Excel/JSON/Parquet I/O, loc/iloc, sorting, filtering)
+│   └── 02_Pandas_Intermediate/                  # pandas_2.ipynb (Nulls, duplicates, apply, datetime, groupby + practice)
 │
-├── EDA & freature Eng/                    # Stage 5: Exploratory Data Analysis & Feature Engineering
-│   ├── Exploretory Data Analysis/         # Univariate, Multivariate EDA, ydata-profiling & extra practice
-│   ├── Starter,_Train_Test_and_Handling_Missing_Values/  # Train-test split & Pandas/SimpleImputer imputation
-│   ├── outlier detection and handling/    # Z-Score, IQR, Winsorization + concept slides (.pptx)
-│   ├── Encoding/                          # LabelEncoder, OrdinalEncoder, OneHotEncoder
-│   └── Scaling/                           # StandardScaler, MinMaxScaler, RobustScaler & ColumnTransformer
+├── 04_Data_Visualization/                       # Stage 4: Static & Interactive Visualization
+│   ├── 01_Matplotlib/                           # Data Visualization.ipynb & solve.ipynb (Line, Scatter, Hist, Bar, Pie)
+│   └── 02_Seaborn_and_Plotly/                   # Visualization with Seaborn and plotly.ipynb (KDE, Facet, Pairplot, Interactive)
 │
-├── Exam/                                  # Assignments, Mid-Term & Final Exam notebooks + questions
-├── AI ML Outline.pdf                      # Course syllabus & roadmap
-├── AI_ML_Journey.pdf                      # AI/ML journey overview
-└── Phitron AI_ML Student Instruction.pdf  # Course guidelines
+├── 05_EDA_and_Feature_Engineering/              # Stage 5: Exploratory Data Analysis & Feature Engineering
+│   ├── 01_Exploratory_Data_Analysis/            # Univariate, Multivariate EDA, ydata-profiling & extra practice
+│   ├── 02_Train_Test_Split_and_Missing_Values/  # Train-test split & Pandas/SimpleImputer imputation
+│   ├── 03_Outlier_Detection_and_Handling/       # Z-Score, IQR, Winsorization + concept slides (.pptx)
+│   ├── 04_Encoding/                             # LabelEncoder, OrdinalEncoder, OneHotEncoder
+│   ├── 05_Scaling_and_Pipelines/                # StandardScaler, MinMaxScaler, RobustScaler & ColumnTransformer
+│   └── Practice Problem.pdf
+│
+└── 06_Exams_and_Assignments/                    # Stage 6: Assignments, Mid-Term & Final Exam notebooks + questions
 ```
 
 ---
@@ -62,46 +70,46 @@ AI-ML/
 
 Follow the modules in this exact sequence — each stage builds directly on the previous one:
 
-### Step 1: Python Fundamentals (`Python/`)
-1. **`Python/Basic/`** — Start with variables & typecasting, numeric types, operators & precedence, user input/output, strings, conditionals, loops, collections (`list`, `tuple`, `set`, `dict`), unpacking, functions, variable scope, and basic `Stack`/`Queue`.
-2. **`Python/Practice/`** — Reinforce fundamentals with `Python Basics Practice Day` (`p1.py`–`p9.py`), `function/` problems, and `Extra Practice/` (`Beginner` → `Medium` → `Hard`).
-3. **`Python/File Handle/File_Handling.ipynb`** — Practice reading/writing text files, cleaning real text data (`emails.txt`, `names.txt`), and safe exception handling.
-4. **`Python/oop/oop.ipynb`** — Learn Object-Oriented Programming: Classes & Objects, Single & Multiple Inheritance, Polymorphism, Encapsulation, and Abstraction (`ABC`).
+### Step 1: Python Fundamentals (`01_Python/`)
+1. **`01_Python/01_Basics/`** — Start with variables & typecasting, numeric types, operators & precedence, user input/output, strings, conditionals, loops, collections (`list`, `tuple`, `set`, `dict`), unpacking, functions, variable scope, and basic `Stack`/`Queue`.
+2. **`01_Python/02_Practice/`** — Reinforce fundamentals with `01_Basics_Practice_Day/` (`p1.py`–`p9.py`), `02_Functions/` problems, and `03_Extra_Practice/` (`01_Beginner` → `02_Medium` → `03_Hard`).
+3. **`01_Python/03_File_Handling/File_Handling.ipynb`** — Practice reading/writing text files, cleaning real text data (`emails.txt`, `names.txt`), and safe exception handling.
+4. **`01_Python/04_OOP/oop.ipynb`** — Learn Object-Oriented Programming: Classes & Objects, Single & Multiple Inheritance, Polymorphism, Encapsulation, and Abstraction (`ABC`).
 
-### Step 2: Numerical Computing with NumPy (`Numpy/`)
+### Step 2: Numerical Computing with NumPy (`02_NumPy/`)
 1. **`Numpy_NDArray.ipynb`** — NDArray creation, attributes, dtypes, random & range arrays, indexing/slicing, **Copy vs View**, advanced indexing, and matrix basics.
 2. **`Data-Analysis.ipynb`** — Vectorized math, logical operations, sorting, searching, counting, descriptive statistics, and linear algebra.
 3. **`Dataset.ipynb`** — Applying NumPy operations on dataset arrays.
 
-### Step 3: Tabular Data Manipulation with Pandas (`Pandas/`)
-1. **`Pandas/Pandas 1/pandas.ipynb`** — Loading multiple file formats (`.csv`, `.xlsx`, `.json`, `.parquet`), inspecting DataFrames, `loc` vs `iloc`, modifying columns/indices, sorting, and conditional filtering.
-2. **`Pandas/Pandas 2/pandas_2.ipynb`** — Creating derived columns, `unique()`/`nunique()`, handling duplicates & missing values, statistical summaries, `apply()`, `datetime`/`timedelta`, and `groupby()` aggregations.
+### Step 3: Tabular Data Manipulation with Pandas (`03_Pandas/`)
+1. **`03_Pandas/01_Pandas_Basics/pandas.ipynb`** — Loading multiple file formats (`.csv`, `.xlsx`, `.json`, `.parquet`), inspecting DataFrames, `loc` vs `iloc`, modifying columns/indices, sorting, and conditional filtering.
+2. **`03_Pandas/02_Pandas_Intermediate/pandas_2.ipynb`** — Creating derived columns, `unique()`/`nunique()`, handling duplicates & missing values, statistical summaries, `apply()`, `datetime`/`timedelta`, and `groupby()` aggregations.
 
-### Step 4: Data Visualization (`Data Visualization/`)
-1. **`Part 1/Data Visualization.ipynb`** → then practice with **`Part 1/solve.ipynb`** — Master core Matplotlib plots (Line, Scatter, Histogram, Bar, Pie).
-2. **`Part 2/Visualization with Seaborn and plotly.ipynb`** — Move to statistical plots with Seaborn (KDE, Countplot, Barplot, FacetGrid, Regplot/Lmplot, Pairplot, Jointplot) and interactive charts with Plotly Express.
+### Step 4: Data Visualization (`04_Data_Visualization/`)
+1. **`01_Matplotlib/Data Visualization.ipynb`** → then practice with **`01_Matplotlib/solve.ipynb`** — Master core Matplotlib plots (Line, Scatter, Histogram, Bar, Pie).
+2. **`02_Seaborn_and_Plotly/Visualization with Seaborn and plotly.ipynb`** — Move to statistical plots with Seaborn (KDE, Countplot, Barplot, FacetGrid, Regplot/Lmplot, Pairplot, Jointplot) and interactive charts with Plotly Express.
 
-### Step 5: Exploratory Data Analysis & Feature Engineering (`EDA & freature Eng/`)
+### Step 5: Exploratory Data Analysis & Feature Engineering (`05_EDA_and_Feature_Engineering/`)
 > **Important Rule:** Always follow this preprocessing order in real ML workflows to avoid **data leakage**!
 
-1. **EDA First** (`Exploretory Data Analysis/`):
+1. **EDA First** (`01_Exploratory_Data_Analysis/`):
    - `EDA_P_1_.ipynb` — Analytical view, feature screening, statistical profiling, Univariate Analysis (categorical & numerical).
    - `EDA_P_2.ipynb` — Multivariate Analysis (Hue countplots, Cat-Num barplots, KDE discrepancy, Scatterplots) & automated HTML reporting via `ydata-profiling` (`my_report.html`).
    - `EDA_Extra_Practice_Problems.ipynb` — 7 hands-on Titanic EDA practice problems.
-2. **Train-Test Split & Missing Values** (`Starter,_Train_Test_and_Handling_Missing_Values/`):
+2. **Train-Test Split & Missing Values** (`02_Train_Test_Split_and_Missing_Values/`):
    - `FE_1(_Starter,_Train_Test_and_Handling_Missing_Values)_.ipynb` — Always call `train_test_split` **before** fitting imputers/scalers/encoders! Covers Pandas & `SimpleImputer` for numerical and categorical columns (mode, `'Missing'` tag, missing indicator).
-3. **Outlier Detection & Handling** (`outlier detection and handling/`):
+3. **Outlier Detection & Handling** (`03_Outlier_Detection_and_Handling/`):
    - Review `prequites of out layer handling.pptx` and `Outlier Detection & Handling.pptx`.
    - `Feature_Engineering_Outlier_Handling_.ipynb` — Detecting and handling outliers with **Z-Score** and **IQR**.
    - `Winsorization_Technique (1).ipynb` — Percentile-based capping (Winsorization).
-4. **Categorical Encoding** (`Encoding/`):
+4. **Categorical Encoding** (`04_Encoding/`):
    - `Encoding(different section).ipynb` — Converting categories to numbers using `LabelEncoder`, `OrdinalEncoder`, and `OneHotEncoder`.
-5. **Feature Scaling & End-to-End Pipeline** (`Scaling/`):
+5. **Feature Scaling & End-to-End Pipeline** (`05_Scaling_and_Pipelines/`):
    - `Feature_Engineering.ipynb` — `StandardScaler` and `MinMaxScaler`.
    - `Robust_Scaler.ipynb` — `RobustScaler` for datasets with outliers.
    - `Titanic_Feature_Engineering_via columntransformer.ipynb` — Putting everything together cleanly with Scikit-Learn's **`ColumnTransformer`** (Split → Impute → Outlier Handling → Encode & Scale → Final ML-Ready Dataset).
 
-### Step 6: Assessments & Practice (`Exam/`)
+### Step 6: Assessments & Practice (`06_Exams_and_Assignments/`)
 - Complete the Python Assignment, Mid-Term, Python Final Exam, and ML Assignment 01 to test end-to-end proficiency.
 
 ---
@@ -138,7 +146,7 @@ Follow the modules in this exact sequence — each stage builds directly on the 
 
 4. **Run Python scripts (`.py`)**
    ```bash
-   python "Python/Basic/function.py"
+   python "01_Python/01_Basics/function.py"
    ```
 
 5. **Run Jupyter Notebooks (`.ipynb`)**
@@ -235,8 +243,8 @@ Upload any `.ipynb` file (along with its matching `.csv` dataset from the same f
 
 ## 5. Course Resources & Exams
 
-- **Reference Guides:** `AI ML Outline.pdf`, `AI_ML_Journey.pdf`, `Phitron AI_ML Student Instruction.pdf`
-- **Solved Exams & Assignments (`Exam/`):**
+- **Reference Guides (`00_Course_Resources/`):** `AI ML Outline.pdf`, `AI_ML_Journey.pdf`, `Phitron AI_ML Student Instruction.pdf`
+- **Solved Exams & Assignments (`06_Exams_and_Assignments/`):**
   - `Python_A_1_(nafilridinssbu_gmail_com).ipynb` — Python Assignment 01
   - `AI_Programming_with_Python_Mid_Term_Solution.ipynb` — Python Mid-Term Solution
   - `Copy_of_Python_Final_Exam_Question.ipynb` — Python Final Exam
